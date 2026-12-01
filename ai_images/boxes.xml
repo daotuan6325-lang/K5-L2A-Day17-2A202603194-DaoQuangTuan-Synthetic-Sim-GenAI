@@ -483,9 +483,9 @@
       <attribute name="source">auto</attribute>
       <attribute name="truncated">false</attribute>
     </box>
-    <box label="person" occluded="1" z_order="0" xtl="921" ytl="351" xbr="959" ybr="410">
+    <box label="person" occluded="1" z_order="0" xtl="921" ytl="351" xbr="960" ybr="410">
       <attribute name="source">auto</attribute>
-      <attribute name="truncated">false</attribute>
+      <attribute name="truncated">true</attribute>
     </box>
     <box label="person" occluded="1" z_order="0" xtl="662" ytl="340" xbr="691" ybr="388">
       <attribute name="source">auto</attribute>

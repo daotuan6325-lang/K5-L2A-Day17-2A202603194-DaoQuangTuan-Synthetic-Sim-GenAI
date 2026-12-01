@@ -65,6 +65,7 @@
 
 - Cách gán nhãn:
   - Box được gợi ý bằng YOLO11x, chỉnh lại với trợ lý AI (xóa phát hiện sai như taplo xe, áo treo, xe ba bánh; thu box người lái; thêm vật sót), sau đó người làm bài rà lại 25 ảnh và không sửa thêm. Vì vậy thuộc tính `source` trong XML là `auto`.
-  - Quy ước: người lái xe hai bánh là `person`, box ôm người là chính; không gán xe máy, xe đạp, xe ba bánh; không gán người ngồi trong xe; bỏ vật dưới 400 px² (20×20); box xe buýt gồm gương. 76 box `occluded`, 17 box `truncated`.
+  - Quy ước: người lái xe hai bánh là `person`, box ôm người là chính; không gán xe máy, xe đạp, xe ba bánh; không gán người ngồi trong xe; bỏ vật dưới 400 px² (20×20); box xe buýt gồm gương. 76 box `occluded`, 18 box `truncated`.
   - Chỗ chưa chắc: xe dính nhau ở `g2_01`, xe vàng thứ ba bên trái `g5_05`, người ở mép phải `g4_03`, đám đông vỉa hè `g5_01` (chỉ gán người tách được).
 - Giấy phép: SDXL base 1.0 theo CreativeML Open RAIL++-M. Không có ảnh trong `data/class_pack/genai/fallback` được dùng.
+- Ghi công: ảnh CARLA dùng để so sánh là của CARLA Simulator (CC BY), xem [ATTRIBUTION.csv](../data/class_pack/ATTRIBUTION.csv).
